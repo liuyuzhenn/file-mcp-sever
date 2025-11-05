@@ -1,0 +1,14 @@
+[project]
+name = "file-mcp"
+version = "0.1.0"
+description = "MCP server for file management"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+    {name = "Yuzhen Liu"}
+]
+dependencies = [
+    "mcp[cli]>=1.20.0",
+    "rg>=0.0.75",
+]
